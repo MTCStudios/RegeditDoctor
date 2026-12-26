@@ -1,0 +1,9 @@
+C:\Users\ondra\source\repos\RegeditDoctor\RegeditDoctor\bin\Release\RegeditDoctor.exe
+C:\Users\ondra\source\repos\RegeditDoctor\RegeditDoctor\bin\Release\RegeditDoctor.pdb
+C:\Users\ondra\source\repos\RegeditDoctor\RegeditDoctor\obj\Release\RegeditDoctor.csproj.AssemblyReference.cache
+C:\Users\ondra\source\repos\RegeditDoctor\RegeditDoctor\obj\Release\RegeditDoctor.Form1.resources
+C:\Users\ondra\source\repos\RegeditDoctor\RegeditDoctor\obj\Release\RegeditDoctor.Properties.Resources.resources
+C:\Users\ondra\source\repos\RegeditDoctor\RegeditDoctor\obj\Release\RegeditDoctor.csproj.GenerateResource.cache
+C:\Users\ondra\source\repos\RegeditDoctor\RegeditDoctor\obj\Release\RegeditDoctor.csproj.CoreCompileInputs.cache
+C:\Users\ondra\source\repos\RegeditDoctor\RegeditDoctor\obj\Release\RegeditDoctor.exe
+C:\Users\ondra\source\repos\RegeditDoctor\RegeditDoctor\obj\Release\RegeditDoctor.pdb
